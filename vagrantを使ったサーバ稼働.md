@@ -55,4 +55,4 @@ map_ip: 192.168.33.10
 $ sh /opt/auriga/auriga-start start
 ```
 
-これでホストマシンから`192.168.33.10`に対してアクセスすればvagrant上に起動しているAurigaにアクセスすることが出来ます。
+これでホストマシンのclientinfo.xmlの接続先を`192.168.33.10`に設定すればvagrant上に起動しているAurigaにアクセスすることが出来ます。
