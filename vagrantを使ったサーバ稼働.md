@@ -37,7 +37,7 @@ $ make sql
 # Aurigaを起動する
 上述したNFSの設定でホストマシンとvagrantはファイル共有が行えます。  
 ホストマシンからGRFファイルをvagrantに移しましょう。  
-vagrantでAurigaを起動するため以下のSTEPでAurigaの設定を行いましょう。
+vagrantでAurigaを起動するため以下のSTEPでAurigaの設定を行いましょう。  
 1. GRFファイルをvagrantマシンに移す
 2. /opt/auriga/conf/grf-files.txtにGRFファイルのパスを設定
 3. /opt/auriga/conf/char_auriga.conf内の`char_ip`を以下のように変更
